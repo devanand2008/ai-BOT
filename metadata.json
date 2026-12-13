@@ -1,0 +1,6 @@
+{
+  "name": "QuantForge — Automated AI Trading Bot Platform",
+  "description": "End-to-end quantitative strategy research, multi-asset 1-hour backtesting, document analysis, pre-incubation testing, and paper trading monitoring platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
